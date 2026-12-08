@@ -31,7 +31,7 @@ About 3 years of experience (including part-time work) shipping backend and full
 | 🧱 [**Mini App Builder**](https://github.com/fahadSBhat/app-bulder) | Describe a small internal tool in plain English; planner and executor LLM agents build a single-page app, shown in a locked-down sandbox, with chat refinement, version history and restore. Layered backend, guardrails, share links, 130 tests. | FastAPI, SQLite, Gemini, vanilla JS, pytest, uv |
 | 💍 **NikahfyMe** (live) | Matrimony app on Google Play and App Store: match recommendations, Expo app, admin dashboard, automated identity verification. | NestJS, React Native (Expo), Next.js, MySQL, Redis, BullMQ |
 | 🏠 [**Bellokey**](https://bellokey.com) (live) | AI real-estate platform: five-tool LangGraph agent with SSE streaming, lead scoring and pgvector recommendations; Next.js frontend, AWS with Terraform. | FastAPI, PostgreSQL, Redis, Next.js, LangGraph, Terraform |
-| 🌾 **Rice Grain Detection** | ResNet-50 attention classifier (98% accuracy) served through FastAPI, with a React Native app. | ResNet-50, FastAPI, React Native |
+| 🌾 **Rice Grain Detection** | ResNet-50 attention classifier (98% accuracy) served through FastAPI, with a React Native app. | TensorFlow/Keras (ResNet-50), FastAPI, React Native |
 | 🌐 [**Portfolio**](https://github.com/fahadSBhat/portofolio) | Personal site, live on Vercel. | TypeScript, React |
 
 ---
