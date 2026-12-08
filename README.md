@@ -32,7 +32,7 @@ About 3 years of experience (including part-time work) shipping backend and full
 | 💍 **NikahfyMe** (live) | Matrimony app on Google Play and App Store: match recommendations, Expo app, admin dashboard, automated identity verification. | NestJS, React Native (Expo), Next.js, MySQL, Redis, BullMQ |
 | 🏠 [**Bellokey**](https://bellokey.com) (live) | AI real-estate platform: five-tool LangGraph agent with SSE streaming, lead scoring and pgvector recommendations; Next.js frontend, AWS with Terraform. | FastAPI, PostgreSQL, Redis, Next.js, LangGraph, Terraform |
 | 🌾 **Rice Grain Detection** | ResNet-50 attention classifier (98% accuracy) served through FastAPI, with a React Native app. | TensorFlow/Keras (ResNet-50), FastAPI, React Native |
-| 🌐 [**Portfolio**](https://github.com/fahadSBhat/portofolio) | Personal site, live on Vercel. | TypeScript, React |
+| 🌐 [**Portfolio**](https://portofolio-olive-theta-41.vercel.app/) | Personal site, live on Vercel. | TypeScript, React |
 
 ---
 
