@@ -6,7 +6,7 @@
 
 <br/>
 
-<a href="https://portofolio-olive-theta-41.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://portofolio-one-opal-48.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
 <a href="https://linkedin.com/in/fahad-bhat-92a72723a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:mailtofahadbhat@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=fahadSBhat&label=Profile%20views&color=0ea5e9&style=for-the-badge" alt="Profile views"/>
@@ -82,7 +82,7 @@ ResNet-50 attention classifier (**98% accuracy**) served through FastAPI, with a
 
 <br/>
 
-### 🌐 [Portfolio site](https://portofolio-olive-theta-41.vercel.app/)
+### 🌐 [Portfolio site](https://portofolio-one-opal-48.vercel.app/)
 Personal site, live on Vercel.
 
 `TypeScript` `React`
