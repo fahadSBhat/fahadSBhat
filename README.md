@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Fahad%20Bhat&fontSize=64&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Full%20Stack%20Engineer%20%C2%B7%20AI%20Agents%20%C2%B7%20Production%20Systems&descSize=18&descAlignY=60&animation=fadeIn" alt="Fahad Bhat banner"/>
+<img src="assets/banner.svg" alt="Fahad Bhat banner"/>
 
 <a href="https://github.com/fahadSBhat"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=FastAPI+%C2%B7+NestJS+%C2%B7+React+%C2%B7+PostgreSQL+%C2%B7+AWS;Building+LLM+agents+and+voice+automation;Load-tests+what+he+builds%2C+then+fixes+the+bottleneck;Open+to+relocate+and+remote+roles" alt="Typing intro"/></a>
 
@@ -133,6 +133,6 @@ I'm open to **backend, full stack and AI engineering** roles, remote or with rel
 
 **mailtofahadbhat@gmail.com**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=120&section=footer" alt="footer"/>
+<img src="assets/footer.svg" alt="footer"/>
 
 </div>
