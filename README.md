@@ -114,8 +114,8 @@ Personal site, live on Vercel.
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=fahadSBhat&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fahadSBhat&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="Top languages"/>
+<img src="https://img.shields.io/github/followers/fahadSBhat?style=for-the-badge&logo=github&labelColor=0f172a&color=0ea5e9" alt="Followers"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FfahadSBhat&query=%24.public_repos&label=Public%20repos&style=for-the-badge&logo=github&labelColor=0f172a&color=0ea5e9" alt="Repos"/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=fahadSBhat&theme=tokyonight&hide_border=true&background=0f172a" alt="Streak"/>
 
